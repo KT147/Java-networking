@@ -1,0 +1,1 @@
+{"order":{"orderId":"0000000001","product":"oranges","amount":1000,"orderReceived":"2026-06-19T14:30:28.730474","orderDeliveryDate":"2026-06-22"}}
